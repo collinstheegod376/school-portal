@@ -4,11 +4,11 @@
 
 @layer utilities {
   .glass-card {
-    @apply bg-white border border-[#2563EB]/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-[24px] backdrop-blur-md;
+    @apply bg-white border border-slate-200 shadow-sm rounded-2xl relative overflow-hidden transition-all duration-300;
   }
 }
 
 body {
   color: #0f172a;
-  background: #F8FAFC;
+  background-color: #F8FAFC;
 }

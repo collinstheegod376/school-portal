@@ -115,18 +115,4 @@ INSERT INTO courses (course_code, course_title, credit_units, level, semester, d
 ('CSC401', 'Artificial Intelligence', 3, 400, 1, 'Computer Science', false),
 ('CSC402', 'Project', 6, 400, 2, 'Computer Science', true);
 
--- Insert sample results for first student
-DO $$
-DECLARE
-    s_id uuid;
-    c_id uuid;
-BEGIN
-    SELECT id INTO s_id FROM students LIMIT 1;
-    SELECT id INTO c_id FROM courses WHERE course_code = 'CSC101';
-    INSERT INTO results (student_id, course_id, semester, session, ca_score, exam_score, grade, grade_points, remark)
-    VALUES (s_id, c_id, 1, '2023/2024', 25, 60, 'A', 5.0, 'Pass');
 
-    SELECT id INTO c_id FROM courses WHERE course_code = 'MTH101';
-    INSERT INTO results (student_id, course_id, semester, session, ca_score, exam_score, grade, grade_points, remark)
-    VALUES (s_id, c_id, 1, '2023/2024', 10, 20, 'F', 0.0, 'Fail');
-END $$;

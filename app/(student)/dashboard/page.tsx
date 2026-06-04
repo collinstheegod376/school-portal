@@ -5,49 +5,43 @@ export default function Dashboard() {
         <h1 className="text-4xl font-bold tracking-tight mb-2">Welcome back, John Doe</h1>
         <div className="flex gap-4 text-sm font-medium">
           <span className="px-3 py-1 rounded-full bg-primary/10 text-primary">ADUN|FS|COM|25|001</span>
-          <span className="px-3 py-1 rounded-full bg-slate-200 text-slate-700">300 Level</span>
+          <span className="px-3 py-1 rounded-full bg-slate-200 text-slate-700">100 Level</span>
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-6 mb-8">
-        <div className="glass-card p-6 relative overflow-hidden col-span-2 flex items-center justify-between">
-          <div className="absolute right-0 top-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
-          <div>
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        <div className="glass-card p-6 sm:p-8 relative overflow-hidden lg:col-span-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 group">
+          <div className="absolute right-0 top-0 w-64 h-64 bg-primary/10 rounded-full blur-[80px] group-hover:bg-primary/20 transition-all duration-700" />
+          <div className="relative z-10 w-full sm:w-auto">
             <p className="text-slate-500 font-medium mb-1">Current CGPA</p>
-            <h2 className="text-5xl font-bold text-slate-900 tracking-tighter">4.82</h2>
-            <p className="mt-2 text-sm text-primary font-semibold flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" /> First Class Honors
+            <h2 className="text-5xl font-bold text-slate-900 tracking-tighter">0.00</h2>
+            <p className="mt-2 text-sm text-slate-500 font-semibold flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-slate-300" /> Pending Results
             </p>
           </div>
-          <div className="w-32 h-32 rounded-full border-8 border-primary/10 border-t-primary border-r-primary flex items-center justify-center shadow-[0_0_30px_rgba(37,99,235,0.2)]">
-            <span className="text-2xl font-bold">96%</span>
+          <div className="w-32 h-32 rounded-full border-8 border-slate-100 flex items-center justify-center">
+            <span className="text-2xl font-bold text-slate-400">0%</span>
           </div>
         </div>
 
         <div className="glass-card p-6 flex flex-col justify-between">
           <div>
             <p className="text-slate-500 font-medium">Total Units</p>
-            <h3 className="text-3xl font-bold text-slate-900 mt-1">112</h3>
+            <h3 className="text-3xl font-bold text-slate-900 mt-1">0</h3>
           </div>
           <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
-            <div className="h-full bg-slate-800 w-[80%]" />
+            <div className="h-full bg-slate-200 w-[0%]" />
           </div>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="glass-card p-6">
           <h3 className="text-lg font-bold mb-4">Pending Registrations</h3>
           <div className="space-y-4">
-            {[1, 2, 3].map(i => (
-              <div key={i} className="flex justify-between items-center p-4 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
-                <div>
-                  <h4 className="font-semibold text-slate-800">CSC30{i}</h4>
-                  <p className="text-sm text-slate-500">3 Units • Core Course</p>
-                </div>
-                <span className="px-3 py-1 rounded-full text-xs font-semibold bg-yellow-50 text-yellow-600 border border-yellow-200">Pending</span>
-              </div>
-            ))}
+            <div className="p-4 rounded-xl border border-slate-100 bg-slate-50 text-center text-slate-500">
+              No pending registrations
+            </div>
           </div>
         </div>
         
